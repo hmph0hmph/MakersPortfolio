@@ -1,5 +1,7 @@
 # Maker Portfolio — Code
 
+**Video demo (2 min):** https://youtu.be/FrUN_QIn7go
+
 Core source for four systems built in Godot 4 (C#, GDScript and GLSL, plus Python and C++ for the
 ragdoll trainer) between 2024 and 2026. These are excerpts: the files that carry each system's
 logic, copied out of their full projects. Scenes, assets, editor tooling, one-off scripts and some
