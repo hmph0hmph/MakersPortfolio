@@ -1,5 +1,7 @@
 # Maker Portfolio — Code
 
+[![Watch the 2-minute video demo](https://img.youtube.com/vi/FrUN_QIn7go/hqdefault.jpg)](https://youtu.be/FrUN_QIn7go)
+
 **Video demo (2 min):** https://youtu.be/FrUN_QIn7go
 
 Core source for four systems built in Godot 4 (C#, GDScript and GLSL, plus Python and C++ for the
